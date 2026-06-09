@@ -1,0 +1,412 @@
+{
+  "batch_id": "01c737b4-ce4d-415d-97f5-4ff4fd584159",
+  "model": "claude-sonnet-4-20250514",
+  "processing_time_ms": 8,
+  "usage": {
+    "input_tokens": 1355,
+    "output_tokens": 2553,
+    "estimated_cost": 0.04236
+  },
+  "tickets": [
+    {
+      "id": "T001",
+      "category": "Billing",
+      "priority": "Critical",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I was charged twice for my subscription this month and need a refund immediately",
+      "confidence": 0.98
+    },
+    {
+      "id": "T002",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The API returns a 500 error whenever I try to upload files larger than 10MB",
+      "confidence": 0.92
+    },
+    {
+      "id": "T003",
+      "category": "Account",
+      "priority": "High",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I forgot my password and the reset email is not arriving",
+      "confidence": 0.92
+    },
+    {
+      "id": "T004",
+      "category": "Feature Request",
+      "priority": "Medium",
+      "assigned_team": "Product",
+      "summary": "Feature request: Can you add dark mode to the dashboard? It would really help during late night work",
+      "confidence": 0.92
+    },
+    {
+      "id": "T005",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: My invoice shows a charge for a plan I downgraded from three months ago",
+      "confidence": 0.92
+    },
+    {
+      "id": "T006",
+      "category": "Technical",
+      "priority": "Critical",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The mobile app crashes immediately on launch on iOS 17",
+      "confidence": 0.98
+    },
+    {
+      "id": "T007",
+      "category": "Account",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I need to update the billing email address on our account",
+      "confidence": 0.88
+    },
+    {
+      "id": "T008",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: Webhook events are not being delivered to our endpoint. Logs show no outbound requests",
+      "confidence": 0.8
+    },
+    {
+      "id": "T009",
+      "category": "Feature Request",
+      "priority": "Low",
+      "assigned_team": "Product",
+      "summary": "Feature request: We would love to see CSV export for all report types, not just the summary view",
+      "confidence": 0.92
+    },
+    {
+      "id": "T010",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: Our enterprise contract ends next month. Who should I speak to about renewal?",
+      "confidence": 0.72
+    },
+    {
+      "id": "T011",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: I am getting a 401 unauthorized error even though my API key is correct",
+      "confidence": 0.92
+    },
+    {
+      "id": "T012",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The dashboard is loading very slowly. It takes over 30 seconds to render",
+      "confidence": 0.91
+    },
+    {
+      "id": "T013",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: I accidentally deleted a project. Is there any way to recover it?",
+      "confidence": 0.55
+    },
+    {
+      "id": "T014",
+      "category": "Account",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: Please add the ability to set custom roles and permissions for team members",
+      "confidence": 0.8
+    },
+    {
+      "id": "T015",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: My annual subscription was not discounted correctly at checkout",
+      "confidence": 0.92
+    },
+    {
+      "id": "T016",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The search functionality is not returning results for queries with special characters",
+      "confidence": 0.69
+    },
+    {
+      "id": "T017",
+      "category": "Account",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I need to transfer my account to a different email address",
+      "confidence": 0.92
+    },
+    {
+      "id": "T018",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: Rate limiting is triggering at much lower thresholds than what our plan specifies",
+      "confidence": 0.76
+    },
+    {
+      "id": "T019",
+      "category": "Feature Request",
+      "priority": "Low",
+      "assigned_team": "Product",
+      "summary": "Feature request: It would be great to have a Slack integration for real-time notifications",
+      "confidence": 0.92
+    },
+    {
+      "id": "T020",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: We were billed for 10 seats but we only have 6 users on the account",
+      "confidence": 0.72
+    },
+    {
+      "id": "T021",
+      "category": "Feature Request",
+      "priority": "High",
+      "assigned_team": "Product",
+      "summary": "Feature request: The export to PDF feature is generating blank pages after the third page",
+      "confidence": 0.87
+    },
+    {
+      "id": "T022",
+      "category": "Account",
+      "priority": "Critical",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I cannot log in. The page just refreshes after I enter my credentials",
+      "confidence": 0.77
+    },
+    {
+      "id": "T023",
+      "category": "Account",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: Our team needs SSO support. We use Okta as our identity provider",
+      "confidence": 0.88
+    },
+    {
+      "id": "T024",
+      "category": "Billing",
+      "priority": "High",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I was charged after I cancelled. I want to know the refund timeline",
+      "confidence": 0.92
+    },
+    {
+      "id": "T025",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: Notifications are not sending to the correct email even after I updated the settings",
+      "confidence": 0.55
+    },
+    {
+      "id": "T026",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The batch API endpoint times out on payloads larger than 100 records",
+      "confidence": 0.69
+    },
+    {
+      "id": "T027",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I need an invoice with our company VAT number included",
+      "confidence": 0.92
+    },
+    {
+      "id": "T028",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: The date filter on reports is ignoring the timezone setting in my profile",
+      "confidence": 0.55
+    },
+    {
+      "id": "T029",
+      "category": "Feature Request",
+      "priority": "Low",
+      "assigned_team": "Product",
+      "summary": "Feature request: Can you provide a public status page so we can check uptime without contacting support?",
+      "confidence": 0.92
+    },
+    {
+      "id": "T030",
+      "category": "Billing",
+      "priority": "High",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: Our payment method was declined but the charge still went through",
+      "confidence": 0.92
+    },
+    {
+      "id": "T031",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: Two-factor authentication is not working. The code I receive is always invalid",
+      "confidence": 0.88
+    },
+    {
+      "id": "T032",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The embedded chart widget is not rendering in Safari",
+      "confidence": 0.8
+    },
+    {
+      "id": "T033",
+      "category": "Account",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I need to add a second admin to our account",
+      "confidence": 0.79
+    },
+    {
+      "id": "T034",
+      "category": "Feature Request",
+      "priority": "Medium",
+      "assigned_team": "Product",
+      "summary": "Feature request: Please add keyboard shortcuts to the editor. It would speed up our workflow",
+      "confidence": 0.92
+    },
+    {
+      "id": "T035",
+      "category": "Billing",
+      "priority": "High",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I have been waiting three weeks for my refund. No update has been provided",
+      "confidence": 0.91
+    },
+    {
+      "id": "T036",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The API documentation examples are returning errors when copied exactly as shown",
+      "confidence": 0.92
+    },
+    {
+      "id": "T037",
+      "category": "Account",
+      "priority": "High",
+      "assigned_team": "Customer Success",
+      "summary": "Account issue: I cannot remove a team member. The delete button is greyed out",
+      "confidence": 0.98
+    },
+    {
+      "id": "T038",
+      "category": "Technical",
+      "priority": "Medium",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: Real-time collaboration is causing conflicts when two users edit the same record",
+      "confidence": 0.8
+    },
+    {
+      "id": "T039",
+      "category": "Feature Request",
+      "priority": "Low",
+      "assigned_team": "Product",
+      "summary": "Feature request: Would you consider adding a white-label option for resellers?",
+      "confidence": 0.92
+    },
+    {
+      "id": "T040",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: My card was charged in USD but my account is set to GBP",
+      "confidence": 0.92
+    },
+    {
+      "id": "T041",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The SAML assertion is failing with an attribute mapping error during SSO login",
+      "confidence": 0.84
+    },
+    {
+      "id": "T042",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: Data imports are silently failing with no error message shown in the UI",
+      "confidence": 0.92
+    },
+    {
+      "id": "T043",
+      "category": "Billing",
+      "priority": "Medium",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I need to downgrade our plan before the next billing cycle",
+      "confidence": 0.92
+    },
+    {
+      "id": "T044",
+      "category": "Feature Request",
+      "priority": "Medium",
+      "assigned_team": "Product",
+      "summary": "Feature request: Please add an audit log so we can track all user actions in the workspace",
+      "confidence": 0.92
+    },
+    {
+      "id": "T045",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The auto-save feature is not working. I lost two hours of work after a browser crash",
+      "confidence": 0.98
+    },
+    {
+      "id": "T046",
+      "category": "Billing",
+      "priority": "High",
+      "assigned_team": "Billing Team",
+      "summary": "Billing issue: I cannot find where to download my past invoices",
+      "confidence": 0.96
+    },
+    {
+      "id": "T047",
+      "category": "Technical",
+      "priority": "High",
+      "assigned_team": "Engineering",
+      "summary": "Technical issue: The integration with Zapier stopped working after your last update",
+      "confidence": 0.92
+    },
+    {
+      "id": "T048",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: We want to migrate our data from a competitor. What is the process?",
+      "confidence": 0.86
+    },
+    {
+      "id": "T049",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: The chart colors in the report do not match our brand colours even after customising",
+      "confidence": 0.55
+    },
+    {
+      "id": "T050",
+      "category": "Other",
+      "priority": "Medium",
+      "assigned_team": "Customer Success",
+      "summary": "General request: I need a formal data processing agreement signed before we can go live",
+      "confidence": 0.86
+    }
+  ]
+}

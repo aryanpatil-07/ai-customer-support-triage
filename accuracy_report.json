@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-06-09T08:06:37.710Z",
+  "overall_precision_percent": 40,
+  "total_reviewed_tickets": 10,
+  "categories": {
+    "Feature Request": {
+      "total_reviewed": 5,
+      "correct_ai_classifications": 4,
+      "precision_percent": 80,
+      "correction_patterns": [
+        {
+          "pattern": "Model classified as Feature Request, human agreed",
+          "count": 4
+        },
+        {
+          "pattern": "Model classified as Feature Request (Medium), human kept category but corrected priority to Low",
+          "count": 1
+        }
+      ]
+    },
+    "Account": {
+      "total_reviewed": 1,
+      "correct_ai_classifications": 0,
+      "precision_percent": 0,
+      "correction_patterns": [
+        {
+          "pattern": "Model classified as Account, human corrected to Feature Request",
+          "count": 1
+        }
+      ]
+    },
+    "Other": {
+      "total_reviewed": 2,
+      "correct_ai_classifications": 0,
+      "precision_percent": 0,
+      "correction_patterns": [
+        {
+          "pattern": "Model classified as Other, human corrected to Account",
+          "count": 1
+        },
+        {
+          "pattern": "Model classified as Other, human corrected to Feature Request",
+          "count": 1
+        }
+      ]
+    },
+    "Billing": {
+      "total_reviewed": 2,
+      "correct_ai_classifications": 0,
+      "precision_percent": 0,
+      "correction_patterns": [
+        {
+          "pattern": "Model classified as Billing (High), human corrected to Account (Low)",
+          "count": 1
+        },
+        {
+          "pattern": "Model classified as Billing, human corrected to Account",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "needs_prompt_refinement": [
+    {
+      "category": "Other",
+      "precision_percent": 0,
+      "total_reviewed": 2
+    },
+    {
+      "category": "Billing",
+      "precision_percent": 0,
+      "total_reviewed": 2
+    },
+    {
+      "category": "Account",
+      "precision_percent": 0,
+      "total_reviewed": 1
+    }
+  ]
+}

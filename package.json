@@ -1,0 +1,16 @@
+{
+  "name": "ai-customer-support-triage",
+  "version": "1.0.0",
+  "description": "AI ticket triage service with feedback loop and accuracy reporting",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "generate:artifacts": "node scripts/generate-artifacts.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
